@@ -1,7 +1,8 @@
 // ✏️  Everything personal lives in this file — change any words you like.
 
 export const HER_NAME = 'Ikee'
-export const AGE = 24
+export const AGE = 25
+export const AGE_WORDS = 'Twenty-five'
 
 // How the letter is signed at the end.
 export const SIGN_OFF = 'Forever yours,'
