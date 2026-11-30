@@ -45,7 +45,7 @@ export const PRIZE = {
 // The love letter, one paragraph per line.
 export const LETTER_GREETING = `Dear ${HER_NAME},`
 export const LETTER = [
-  "Twenty-four looks unfairly good on you. I made this little corner of the internet just for you, because a normal card didn't feel like enough.",
+  "Twenty-five looks unfairly good on you. I made this little corner of the internet just for you, because a normal card didn't feel like enough.",
   "Thank you for being you. For your patience with me, for your kindness, for the way you cheer me on and make even my hardest days feel lighter. I don't say it enough, but I see everything you do — and I appreciate you more than words on a screen can hold.",
   "You make ordinary days feel worth remembering. The way you laugh, the way you care, the way you show up for the people you love — I notice all of it, and I'm so grateful that I'm the one who gets to love you.",
   'I hope this year is gentle with you, generous to you, and full of the kind of joy that sneaks up on you on a random Tuesday.',
