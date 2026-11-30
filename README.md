@@ -1,4 +1,4 @@
-# Happy 24th Birthday, Ikee ♥
+# Happy 25th Birthday, Ikee ♥
 
 A little animated birthday experience, built with React + Vite, made for phones.
 
@@ -17,7 +17,7 @@ Open `src/content.js` — every word (the wishes, the scratch-card gift, the let
 You need Node.js (18 or newer).
 
 ```bash
-cd ikee-24th-birthday
+cd ikee-25th-birthday
 npm install
 npm run dev
 ```
