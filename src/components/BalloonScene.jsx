@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import SplitText from './SplitText.jsx'
 import { burst, fireworkShow, rain } from '../fx/confetti.js'
 import { pop as popSound, chime } from '../fx/audio.js'
-import { AGE, HER_NAME } from '../content.js'
+import { AGE, AGE_WORDS, HER_NAME } from '../content.js'
 
 const PALETTE = [
   ['#ff8dbb', '#d93a7a'],
@@ -104,7 +104,7 @@ export default function BalloonScene() {
             </span>
           ))}
         </div>
-        <p className="sub">Twenty-four years of you. The world got lucky.</p>
+        <p className="sub">{AGE_WORDS} years of you. The world got lucky.</p>
       </div>
 
       <div className={`pop-counter ${pops >= AGE ? 'won' : ''}`}>

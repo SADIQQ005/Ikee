@@ -4,9 +4,9 @@ A little animated birthday experience, built with React + Vite, made for phones.
 
 **What's inside (in order):**
 1. A wobbling gift box — tap it and it bursts open with confetti, and a music-box "Happy Birthday" starts playing
-2. "Happy Birthday Ikee 24" with confetti rain, fireworks and balloons she can pop (pop 24 for a surprise)
-3. A cake with "24" candles — she blows into the phone's mic to blow them out (or taps them)
-4. A wish jar with 24 glowing notes — one wish for every year
+2. "Happy Birthday Ikee 25" with confetti rain, fireworks and balloons she can pop (pop 25 for a surprise)
+3. A cake with "25" candles — she blows into the phone's mic to blow them out (or taps them)
+4. A wish jar with 25 glowing notes — one wish for every year
 5. A gold scratch card hiding a gift
 6. A sealed love letter that types itself out, with floating hearts and fireworks
 
