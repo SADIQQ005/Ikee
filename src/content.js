@@ -1,13 +1,13 @@
 // ✏️  Everything personal lives in this file — change any words you like.
 
 export const HER_NAME = 'Ikee'
-export const AGE = 24
+export const AGE = 25
 
 // How the letter is signed at the end.
 export const SIGN_OFF = 'Forever yours,'
 export const FROM = 'Sadeeq ♥'
 
-// The 24 wishes inside the wish jar (one for every year).
+// The 25 wishes inside the wish jar (one for every year).
 export const WISHES = [
   'That you laugh so hard this year your cheeks hurt — and often.',
   "That every dream you've whispered starts whispering back.",
@@ -32,7 +32,7 @@ export const WISHES = [
   'Friends who feel like home.',
   'Less overthinking, more believing in yourself.',
   'Little surprises that make you smile for no reason.',
-  "That 24 becomes your best year yet — and that I'm there for all of it.",
+  "That 25 becomes your best year yet — and that I'm there for all of it.",
 ]
 
 // What's hidden under the scratch card.
